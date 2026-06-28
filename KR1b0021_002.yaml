@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1b0021/krp/v1/juan/2
+seq: 2
+front:
+  text: 洪範統一考證十一頁前八行咸進其行原本作咸造其行案正義
+  hash: sha256:890319ee81d01aa0b5d011dbc5c763616ac0c498d303f3126b7449b70a9377f3
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1b0021_WYG_002-1a, image: WYG0059/WYG0059-0659c.png}
+body:
+  text: 引之前說以進訓羞蓋本於雅訓今改正
+  hash: sha256:633a2837f2af8de072f317bb0657a1c28258b889e0604f57d8df5d1b7531d3d1
+metadata:
+  title: 洪範統一
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:02:19.828628'
+  juan_title: 考證
+  source:
+    repository: kanripo
+    path: KR1b0021/KR1b0021_002.txt
+hash: sha256:6e20bc60908fdb13d380c7e1b5a67955e024b4e333da22b3f77ae3946abdbab2
