@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR1b0021_WYG_002-1a, image: WYG0059/WYG0059-0659c.png}
 body:
-  text: 引之前說以進訓羞蓋本於雅訓今改正
-  hash: sha256:633a2837f2af8de072f317bb0657a1c28258b889e0604f57d8df5d1b7531d3d1
+  text: 引之前説以進訓羞盖本於雅訓今改正
+  hash: sha256:97e14eb479199b631f66ba56c662264c2cd64d5824c781f1b23cfc3ef3b20daa
 metadata:
   title: 洪範統一
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR1b0021/KR1b0021_002.txt
-hash: sha256:6e20bc60908fdb13d380c7e1b5a67955e024b4e333da22b3f77ae3946abdbab2
+hash: sha256:4950235a151909394897b519ef964223e62bb74b03f76d704dc55a9b0436a528
